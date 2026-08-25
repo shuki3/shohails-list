@@ -1,0 +1,401 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Shohail'List</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- LEVEL UP POPUP -->
+<div id="levelUpPopup">
+
+    <div class="level-up-content">
+
+        <div class="level-up-icon">🔥</div>
+
+        <p>LEVEL UP!</p>
+
+        <h1>LEVEL <span id="newLevel">02</span></h1>
+
+        <span>Keep cooking. 🚀</span>
+
+    </div>
+
+</div>
+
+<!-- REMINDER MODAL -->
+<div id="reminderModal">
+
+    <div class="reminder-modal-content">
+
+        <div class="reminder-modal-icon">
+            ⏰
+        </div>
+
+        <h2>Set Reminder</h2>
+
+        <p id="reminderTaskName">
+            Task reminder
+        </p>
+
+        <div class="reminder-field">
+
+            <label for="reminderDate">
+                DATE
+            </label>
+
+            <input
+                type="date"
+                id="reminderDate"
+            >
+
+        </div>
+
+        <div class="reminder-field">
+
+            <label for="reminderTime">
+                TIME
+            </label>
+
+            <input
+                type="time"
+                id="reminderTime"
+            >
+
+        </div>
+
+        <div class="reminder-buttons">
+
+    <button id="cancelReminder">
+        Close
+    </button>
+
+    <button id="deleteReminder">
+        Cancel Reminder
+    </button>
+
+    <button id="saveReminder">
+        Set Reminder
+    </button>
+
+</div>
+
+        </div>
+
+    </div>
+
+</div>
+
+<!-- PROFILE PAGE -->
+<div id="profilePage">
+
+    <div class="profile-page-content">
+
+        <button id="closeProfile" class="close-profile">
+            ←
+        </button>
+
+        <div class="profile-avatar">
+            👤
+        </div>
+
+        <h1>Profile</h1>
+
+        <div class="profile-card">
+
+            <div class="profile-item">
+
+                <span class="profile-label">
+                    NAME
+                </span>
+
+                <span id="profileName">
+                    —
+                </span>
+
+            </div>
+
+            <div class="profile-divider"></div>
+
+            <div class="profile-item">
+
+                <span class="profile-label">
+                    FAVOURITE MOVIE
+                </span>
+
+                <span id="profileMovie">
+                    —
+                </span>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+    <!-- SPLASH SCREEN -->
+<div id="splashScreen">
+
+    <div class="splash-content">
+
+        <div class="splash-logo">✦</div>
+
+        <h1>Shohail's List</h1>
+
+        <p>getting things ready...</p>
+
+        <div class="loading-bar">
+            <div class="loading-fill"></div>
+        </div>
+
+    </div>
+
+</div>
+
+    <div class="app">
+
+        <!-- FIRST-TIME ONBOARDING -->
+<div id="onboardingScreen">
+
+    <div class="onboarding-content">
+
+        <div class="onboarding-logo">✦</div>
+
+        <p class="onboarding-small">WELCOME TO</p>
+
+        <h1>Shohail's List</h1>
+
+        <p class="onboarding-subtitle">
+            Let's make this yours.
+        </p>
+
+        <div class="onboarding-form">
+
+            <label for="nameInput">
+                What's your name?
+            </label>
+
+            <input
+                type="text"
+                id="nameInput"
+                placeholder="Enter your name..."
+                autocomplete="off"
+            >
+
+            <label for="movieInput">
+                What's your favourite movie?
+            </label>
+
+            <input
+                type="text"
+                id="movieInput"
+                placeholder="Enter your favourite movie..."
+                autocomplete="off"
+            >
+
+            <button id="startAppButton">
+                LET'S GO →
+            </button>
+
+        </div>
+
+    </div>
+
+</div>
+
+        <!-- HEADER -->
+        <header class="header">
+
+    <button id="profileButton" class="profile-button" title="Profile">
+        👤
+    </button>
+
+    <div>
+        <div class="logo">
+            <span>✦</span> Shohail's List
+        </div>
+
+        <p class="tagline">
+            lock in. get shit done.
+        </p>
+    </div>
+
+    <button id="themeButton" class="theme-btn">
+        ☀️
+    </button>
+
+</header>
+
+
+<!-- LOCK-IN DASHBOARD -->
+
+<div class="lock-dashboard">
+
+    <div class="level-row">
+
+        <div>
+            <span class="dashboard-label">CURRENT LEVEL</span>
+            <h2>
+                LEVEL <span id="userLevel">01</span>
+            </h2>
+        </div>
+
+        <div class="xp-number">
+            <span id="xpAmount">0</span> XP
+        </div>
+
+    </div>
+
+
+    <div class="xp-bar">
+
+        <div id="xpFill"></div>
+
+    </div>
+
+
+    <div class="dashboard-stats">
+
+        <div>
+            <span class="dashboard-icon">🔥</span>
+            <strong id="streakCount">0</strong>
+            <small>DAY STREAK</small>
+        </div>
+
+        <div>
+            <span class="dashboard-icon">⚡</span>
+            <strong id="missionCount">0</strong>
+            <small>MISSIONS</small>
+        </div>
+
+    </div>
+
+
+    
+
+</div>
+
+
+        <!-- SEARCH -->
+        <div class="search-box">
+
+            <span>⌕</span>
+
+            <input
+                type="text"
+                id="searchInput"
+                placeholder="what are we doing today?"
+            >
+
+        </div>
+
+
+        <!-- ADD TASK -->
+        <div class="add-box">
+
+            <input
+                type="text"
+                id="taskInput"
+                placeholder="add something..."
+            >
+
+            <button id="addButton">
+                + Add
+            </button>
+
+        </div>
+
+
+        <!-- FILTERS -->
+        <div class="filters">
+
+            <button id="allFilter" class="filter active">
+                ALL
+            </button>
+
+            <button id="activeFilter" class="filter">
+                🔥 ACTIVE
+            </button>
+
+            <button id="completedFilter" class="filter">
+                ✓ DONE
+            </button>
+
+        </div>
+
+        <div class="stats">
+
+    <div class="stat-card">
+        <span class="stat-icon">📋</span>
+        <strong id="totalTasks">0</strong>
+        <small>TOTAL</small>
+    </div>
+
+    <div class="stat-card">
+        <span class="stat-icon">🔥</span>
+        <strong id="activeTasks">0</strong>
+        <small>ACTIVE</small>
+    </div>
+
+    <div class="stat-card">
+        <span class="stat-icon">✓</span>
+        <strong id="completedTasks">0</strong>
+        <small>COMPLETED</small>
+    </div>
+
+    </div>
+
+    <div class="progress-section">
+
+    <div class="progress-info">
+        <span>Today's progress</span>
+        <strong id="progressPercent">0%</strong>
+    </div>
+
+    <div class="progress-bar">
+        <div id="progressFill"></div>
+    </div>
+
+    <div id="completionMessage" class="completion-message">
+    Keep going. You're doing great. 🔥
+    </div>
+
+    </div>
+        <!-- TASKS -->
+        <ul id="taskList"></ul>
+
+
+        <!-- BOTTOM BAR -->
+        <div class="bottom-bar">
+
+            <p id="taskCount">
+                0 tasks left
+            </p>
+
+            <button id="clearCompleted">
+                Clear completed
+            </button>
+
+        </div>
+
+
+        <!-- QUOTE -->
+        <div class="quote">
+            small steps &gt; no steps.
+        </div>
+
+    </div>
+
+
+    <script src="capacitor-bridge.js"></script>
+    <script src="script.js"></script>
+
+</body>
+</html>
